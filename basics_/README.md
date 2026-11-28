@@ -19,6 +19,7 @@ int main(void): Entry point of the program; takes no arguments and returns an in
 printf("Hello, World!\n");`: Prints formatted text to the console, where \n moves the cursor to a new line.
 return 0;: Signals successful program termination to the operating system.
 Semicolons (;) & Braces{}: Statements end with ; and function bodies are enclosed within {}.
+
                                                  Day-2
 #A C program demonstrating basic arithmetic operations (+, -, *, /, %) and floating-point division using typecasting.
 
