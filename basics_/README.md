@@ -90,3 +90,53 @@ Address-of Operator (&): scanf() requires & before the variable name (e.g., &age
 Precision Formatting: Using %.2f inside printf() rounds and displays a float up to 2 decimal places.
 
 Escape Sequences: \n moves the cursor to a new line for cleaner console output.
+
+                                                day-4
+## a basic monthly expense & savings cal. using some input and output functions!!
+
+#include <stdio.h>
+int main()
+{
+    //a monthly expense & savings cal.
+    float monthly_income, house_rent, utility_bill, transport_bill, grocery_bill, others_bill;
+
+    printf("enter your monthly income:");
+    scanf("%f", &monthly_income);
+
+    printf("enter your house rent:");
+    scanf("%f", &house_rent);
+
+    printf("enter your utility bill:");
+    scanf("%f", &utility_bill);
+
+    printf("enter your transportation bill:");
+    scanf("%f", &transport_bill);
+
+    printf("enter your grocery bill:");
+    scanf("%f", &grocery_bill);
+
+    printf("enter your others bill;");
+    scanf("%f", &others_bill);
+
+    float total_expenses = house_rent + utility_bill + transport_bill + grocery_bill + others_bill;
+
+    printf("your monthly total expense:%.2f\n", total_expenses);
+    float savings = monthly_income - total_expenses;
+
+    printf("your savings will:%.2f\n", savings);
+    float expense_per_day = total_expenses / 30;
+
+    printf("you have to bear %.2f expenses everyday on an avarage\n", expense_per_day);
+    return 0;
+
+}
+
+## Monthly Expense & Savings Calculator
+
+### Key Takeaways
+* **Floating-Point Variables (`float`):** Declared multiple `float` variables in a single statement to store decimal values for income and expense categories.
+* **User Input (`scanf`) & Address-of Operator (`&`):** Used `scanf("%f", &variable)` to capture user-entered numeric values directly into memory addresses.
+* **Arithmetic Operations & Variable Reuse:** Computed `total_expenses` once and reused that stored result to calculate both `savings` and `expense_per_day`, avoiding redundant calculations.
+* **Implicit Type Conversion in Division:** Divided a `float` (`total_expenses`) by an integer literal (`30`), which automatically promotes the result to a floating-point average.
+* **Formatted Output (`%.2f`):** Used the `%.2f` format specifier inside `printf()` to display currency and average figures rounded cleanly to two decimal places.
+
