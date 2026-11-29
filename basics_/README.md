@@ -231,3 +231,19 @@ int marks = 90;
 - Does not store decimal values.
 - Declared using the int keyword.
 - Commonly used for age, marks, counting, and mathematical operations involving whole numbers.
+
+### Floating Point (`float`)
+
+A floating-point data type in C is used to store numbers that contain decimal points. It allows us to represent fractional values, unlike integers. In C, `float` is commonly used when decimal values are needed.
+
+**Examples:**
+float height = 5.8f;
+float price = 99.50f;
+float temperature = 36.5f;
+
+**Key Takeaways:**
+- Used to store numbers with decimal points.
+- Can represent fractional values.
+- Declared using the float keyword.
+- Usually provides about 6–7 significant decimal digits of precision.
+- Commonly used for measurements, prices, and scientific calculations.
