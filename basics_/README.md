@@ -140,3 +140,77 @@ int main()
 * **Implicit Type Conversion in Division:** Divided a `float` (`total_expenses`) by an integer literal (`30`), which automatically promotes the result to a floating-point average.
 * **Formatted Output (`%.2f`):** Used the `%.2f` format specifier inside `printf()` to display currency and average figures rounded cleanly to two decimal places.
 
+                                                  Day-5
+##temp
+
+#include <stdio.h>
+int main()
+{
+    int a = 10, b = 20;
+    printf("a = %d\n", a);
+    printf("b = %d\n", b);
+    int temp;
+    temp = a;
+    a = b;
+    b = temp;
+    printf("a = %d\n", a);
+    printf("b = %d\n", b);
+}
+
+This C program demonstrates how to swap the values of two integer variables using a temporary variable (temp).
+
+Code Explanation
+
+int a = 10, b = 20;
+
+Declares two integer variables.
+
+Assigns 10 to a and 20 to b.
+
+printf("a = %d\n", a);
+
+Prints the current value of a.
+
+%d is the format specifier used to display integer values.
+
+\n moves the cursor to a new line.
+
+int temp;
+
+Declares a temporary integer variable.
+
+It helps store a value during the swapping process.
+
+temp = a;
+
+Copies the value of a into temp.
+
+Now, temp = 10.
+
+a = b;
+
+Assigns the value of b to a.
+
+Now, a = 20.
+
+b = temp;
+
+Assigns the original value of a (stored in temp) to b.
+
+Now, b = 10.
+
+Key Takeaways
+
+Variable Declaration: Learned how to declare integer variables using int.
+
+Variable Assignment: Understood how to assign and update variable values.
+
+Temporary Variable: Learned how to use a temporary variable to preserve data during an operation.
+
+Swapping: Understood how to exchange the values of two variables without losing the original values.
+
+printf(): Practiced displaying integer values using the %d format specifier.
+
+Escape Sequence: Learned that \n moves the output to a new line.
+
+Program Flow: Understood how C executes statements sequentially from top to bottom.
