@@ -214,3 +214,20 @@ printf(): Practiced displaying integer values using the %d format specifier.
 Escape Sequence: Learned that \n moves the output to a new line.
 
 Program Flow: Understood how C executes statements sequentially from top to bottom.
+
+                                               Day-6
+##data types-basics
+### Integer (`int`)
+
+An integer is a data type in C programming that is used to store whole numbers without decimal points. It can store positive numbers, negative numbers, and zero.
+
+**Examples:**
+int age = 18;
+int temperature = -5;
+int marks = 90;
+
+**Key Takeaways:**
+- Used to store whole numbers.
+- Does not store decimal values.
+- Declared using the int keyword.
+- Commonly used for age, marks, counting, and mathematical operations involving whole numbers.
