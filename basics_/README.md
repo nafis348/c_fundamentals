@@ -13,7 +13,8 @@ int main(void)
 }
 
 
-Key Takeaways
+Key Takeaways:
+
 #include <stdio.h>: Imports the Standard Input/Output library required for printf().
 int main(void): Entry point of the program; takes no arguments and returns an integer status code.
 printf("Hello, World!\n");`: Prints formatted text to the console, where \n moves the cursor to a new line.
@@ -217,33 +218,117 @@ Program Flow: Understood how C executes statements sequentially from top to bott
 
                                                Day-6
 ##data types-basics
-### Integer (`int`)
+### Integer (int)
 
 An integer is a data type in C programming that is used to store whole numbers without decimal points. It can store positive numbers, negative numbers, and zero.
 
-**Examples:**
+Examples:
 int age = 18;
 int temperature = -5;
 int marks = 90;
 
 **Key Takeaways:**
-- Used to store whole numbers.
-- Does not store decimal values.
-- Declared using the int keyword.
-- Commonly used for age, marks, counting, and mathematical operations involving whole numbers.
+Used to store whole numbers.
+Does not store decimal values.
+Declared using the int keyword.
+Commonly used for age, marks, counting, and mathematical operations involving whole numbers.
 
 ### Floating Point (`float`)
 
 A floating-point data type in C is used to store numbers that contain decimal points. It allows us to represent fractional values, unlike integers. In C, `float` is commonly used when decimal values are needed.
 
-**Examples:**
+Examples:
 float height = 5.8f;
 float price = 99.50f;
 float temperature = 36.5f;
 
 **Key Takeaways:**
-- Used to store numbers with decimal points.
-- Can represent fractional values.
-- Declared using the float keyword.
-- Usually provides about 6–7 significant decimal digits of precision.
-- Commonly used for measurements, prices, and scientific calculations.
+Used to store numbers with decimal points.
+Can represent fractional values.
+Declared using the float keyword.
+Usually provides about 6–7 significant decimal digits of precision.
+Commonly used for measurements, prices, and scientific calculations.
+
+                                              Day-7
+1. Double Data Type
+The double data type is used to store decimal numbers with higher precision than float.
+
+Code Example:
+
+#include <stdio.h>
+
+int main()
+{
+    double price = 99.99;
+    double pi = 3.1415926535;
+
+    printf("Price = %.2f\n", price);
+    printf("Value of PI = %.10f\n", pi);
+
+    return 0;
+}
+
+Output:
+
+Price = 99.99
+Value of PI = 3.1415926535
+
+Explanation:
+double price = 99.99; declares a double variable named price.
+double pi = 3.1415926535; stores a decimal number with high precision.
+%.2f displays two digits after the decimal point.
+%.10f displays ten digits after the decimal point.
+\n moves the cursor to a new line.
+
+Format Specifiers:
+Format Specifier	Description
+%f	Used to print a double value with printf().
+%lf	Used to read a double value with scanf().
+%.2f	Prints two digits after the decimal point.
+%.10f	Prints ten digits after the decimal point.
+
+Important: In C, printf() uses %f for double, while scanf() uses %lf.
+
+2. Char Data Type
+The char data type is used to store a single character, such as letters, numbers, or symbols.
+
+A character must be enclosed in single quotation marks (' ').
+
+Code Example:
+
+#include <stdio.h>
+
+int main()
+{
+    char grade = 'A';
+    char symbol = '@';
+
+    printf("My Grade = %c\n", grade);
+    printf("My Symbol = %c\n", symbol);
+
+    return 0;
+}
+
+Output:
+My Grade = A
+My Symbol = @
+
+Explanation:
+char grade = 'A'; declares a character variable named grade.
+char symbol = '@'; stores a special character.
+%c is used to display a character.
+Single quotation marks are required when assigning a character.
+
+Format Specifiers:
+Format Specifier	Description
+%c	Displays or reads a character.
+%d	Displays the integer value of a character (ASCII value for basic ASCII characters).
+
+Key Takeaways
+double stores decimal numbers with higher precision than float.
+char stores a single character.
+Use %f with printf() to display a double.
+Use %lf with scanf() to input a double.
+Use %c to display or input a character.
+Use %d to display the ASCII integer value of a basic ASCII character.
+Always use single quotation marks for character literals.
