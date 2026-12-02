@@ -332,3 +332,9 @@ Use %lf with scanf() to input a double.
 Use %c to display or input a character.
 Use %d to display the ASCII integer value of a basic ASCII character.
 Always use single quotation marks for character literals.
+
+                                                  Day-8
+##1st day of 3 days challenge!!
+#.swap two floating number without using temp command!!
+hint:math is the key to solution!!
+check "temp-challenge.c" file for solution!!!
