@@ -338,3 +338,9 @@ Always use single quotation marks for character literals.
 #.swap two floating number without using temp command!!
 hint:math is the key to solution!!
 check "temp-challenge.c" file for solution!!!
+
+                                                   Day-9
+##2nd day of 3 day challenge!!
+#make a converter,where user can input temperature in celsius,your program must convert it in kelvin!!
+hint:K=C+273.15!!
+check "converter.c" file for solution!!
