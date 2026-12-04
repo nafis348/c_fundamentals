@@ -344,3 +344,9 @@ check "temp-challenge.c" file for solution!!!
 #make a converter,where user can input temperature in celsius,your program must convert it in kelvin!!
 hint:K=C+273.15!!
 check "converter.c" file for solution!!
+
+                                                    Day-10
+##last day of 3 day challenge
+#make program that converts seconds into hours,minutes and seconds!!!
+hint:nothing for last day!!
+check "last-challenge.c" for solution!!
